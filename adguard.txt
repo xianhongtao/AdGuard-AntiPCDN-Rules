@@ -3,6 +3,8 @@
 ||*pcdn*.biliapi.net^$important
 ||mcdn.bilivideo.com^$important
 ||mcdn.bilivideo.cn^$important
+||szbdyd.com^$important
+||mountaintoys.cn^$important
 
 ! douyu
 
@@ -30,6 +32,7 @@
 ||p2ptun.qq.com^$important
 ||p2pupdate.gamedl.qq.com^$important
 ||p2pupgrade.gamedl.qq.com^$important
+||tp2p.kg.qq.com^$important
 
 ! kuaishou / yximgs
 
@@ -39,10 +42,26 @@
 
 ||stun.hitv.com^$important
 
+! iqiyi
+
+||tpa-hcdn.iqiyi.com^$important
+||hcdn.qiyi.com^$important
+
+! youku
+
+||*pcdn*.youku.com^$important
+
+! ximalaya
+
+||pcdn.xmcdn.com^$important
+
+! netease
+
+||xinqiucc.com^$important
+||163jiasu.com^$important
+
 ! others (待归类)
 
-||szbdyd.com^$important
-||mountaintoys.cn^$important
 ||bsccdn.net^$important
 ||ietheivaicai.com^$important
 ||kuiniuca.com^$important
@@ -52,3 +71,4 @@
 ||saxysec.com^$important
 ||uhabo.com^$important
 ||xycdn.com^$important
+||jomodns.cn^$important
